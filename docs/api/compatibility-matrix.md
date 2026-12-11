@@ -4,7 +4,7 @@ This matrix summarizes the expected rendering mode behavior for each platform/ba
 
 ## Version Baseline
 
-Current builds are based on the Rust `cef` / `cef-dll-sys` crates resolved as `158.0.0+158.0.6` in `Cargo.lock`. The matching CEF runtime version is pinned as `CEF_VERSION` in `mise.toml`; use it when installing CEF binaries manually:
+Current builds are based on the Rust `cef` / `cef-dll-sys` crates resolved as `158.1.0+158.0.7` in `Cargo.lock`. The matching CEF runtime version is pinned as `CEF_VERSION` in `mise.toml`; use it when installing CEF binaries manually:
 
 ```bash
 export CEF_PATH="$HOME/.local/share/cef"
