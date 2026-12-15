@@ -6,7 +6,7 @@
 rust = { version = "nightly", components = "rustfmt,clippy" }
 node = "24.16.0"
 pnpm = "11.3.0"
-"cargo:export-cef-dir" = "158.1.0+158.0.7"
+"cargo:export-cef-dir" = "158.1.1+158.0.7"
 
 [env]
 # Keep this in sync with the resolved cef / cef-dll-sys version in Cargo.lock,
